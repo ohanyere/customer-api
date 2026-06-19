@@ -51,7 +51,7 @@ jobs:
     needs: build-sign
     uses: ohanyere/platform-core/.github/workflows/reusable-scan.yaml@main
     with:
-      image_ref: kuberpull/__SERVICE_NAME__:${{ github.sha }}
+      image_ref: kuberpull/customer-api:${{ github.sha }}
     secrets: inherit
 
   policy-check:
